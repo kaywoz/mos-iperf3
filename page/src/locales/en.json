@@ -1,0 +1,15 @@
+{
+  "plugin_iperf3": {
+    "title": "iperf3",
+    "server": "Server",
+    "port_label": "Port",
+    "start_server": "Start Server",
+    "stop_server": "Stop Server",
+    "server_hint": "Starts iperf3 in server mode in a terminal session; closing the terminal stops it.",
+    "save_default_port": "Save as default port",
+    "client": "Client Test",
+    "host_label": "Target host",
+    "duration_label": "Duration (s)",
+    "run_test": "Run Test"
+  }
+}

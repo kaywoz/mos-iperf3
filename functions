@@ -1,0 +1,11 @@
+#!/bin/bash
+
+install() {
+  if [ ! -f /usr/bin/plugins/iperf3 ] ; then
+    ln -sf /usr/bin/iperf3 /usr/bin/plugins/iperf3
+  fi
+}
+
+uninstall() {
+  rm -f /usr/bin/plugins/iperf3
+}
