@@ -1,6 +1,5 @@
 # mos-iperf3 — Claude working instructions
 
-
 This repo is part of the **MOS** work unit, defined in kaywoz/home0ps
 `CLAUDE.md` §10 together with home0ps, mos-templates and the other MOS
 repos. Follow that file's rules for sessions, branches, PII and writing
